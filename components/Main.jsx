@@ -1,7 +1,18 @@
+import "./Main.css";
+
 function Main() {
 	return (
 		<main>
-			<p>Welcome to ClaudeChef</p>
+			<form className="ingredient-form">
+				<input
+					type="text"
+					className="ingredient-input"
+					placeholder="e.g. oregano"
+				/>
+				<button type="submit" className="add-button">
+					+ Add ingredient
+				</button>
+			</form>
 		</main>
 	);
 }
